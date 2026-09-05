@@ -1,4 +1,3 @@
-
 import AppRoute from "./AppRoute/AppRoute";
 import ScrollToTop from "./components/ScrollToTop";
 

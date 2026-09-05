@@ -1,6 +1,6 @@
 import virgimg from "../assets/virg.png";
 import Sipimg from "../assets/Sip.png";
-import ManAdimg from "../assets/ManAd.png";
+import Estateimg from "../assets/Estate.png";
 import Ecomimg from "../assets/Ecom.png";
 
 export const projects = [
@@ -39,7 +39,7 @@ export const projects = [
         title: "Mangroove Real Estate",
         description:
             "A responsive real estate website with property listings and a modern user interface.",
-        image: ManAdimg,
+        image: Estateimg,
         tech: ["React", "Tailwind CSS", "JavaScript"],
         live: "https://your-live-link.com",
         github: "https://github.com/afam001/mangroove",

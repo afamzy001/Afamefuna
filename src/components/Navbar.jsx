@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { Menu, X, ArrowUpRight } from "lucide-react";
 import logo from "../assets/logo.png";
 import { TbArrowUpRight } from "react-icons/tb";
 import { LuX } from "react-icons/lu";

@@ -1,7 +1,7 @@
 import { TbArrowUpRight } from "react-icons/tb";
-import { FaGithub } from "react-icons/fa";
+// import { FaGithub } from "react-icons/fa";
 import virgimg from "../assets/virg.png";
-import ManADimg from "../assets/MAnAD.png";
+import Estateimg from "../assets/Estate.png";
 import lizzyimg from "../assets/lizzy.jpg";
 import salesimg from "../assets/sales.jpg";
 import amaimg from "../assets/ama.jpg";
@@ -58,7 +58,7 @@ const projects = [
         description:
             "is a modern and professional Escrow platform for discovering quality properties and reliable real estate services. Explore available properties for sale or lease, manage your property needs, find comfortable BNB rentals, and connect with experienced surveyors. Browse our service packages, view featured projects, and send enquiries to our team for expert assistance with your real estate needs.",
         technologies: ["React", "Tailwind CSS", "JavaScript"],
-        image: ManADimg,
+        image: Estateimg,
         // liveLink: "#",
         // githubLink: "#",
     },
