@@ -8,93 +8,76 @@ import profileimg from "../assets/profile.png"
 function About() {
     return (
         <section
-            // id="about"
-            className="bg-[#f3f0e8] px-6 py-24 lg:px-10 lg:py-32"
+
+            id="about"
+            className="overflow-hidden  bg-[#193326] px-4 py-16 sm:px-6 sm:py-20 lg:px-10 lg:py-32"
         >
-            <div className="mx-auto max-w-7xl">
+
+            <div className="mx-auto w-full max-w-7xl ">
 
                 {/* Section Header */}
-                <div className="mb-16 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-                    <div>
-                        <p className="mb-4 text-sm font-medium uppercase tracking-[0.25em] text-[#5f6368]">
-                            About Me
-                        </p>
+                <div className="mb-12  sm:mb-16">
+                    <p className="mb-4 text-xs font-medium uppercase tracking-[0.2em] text-[#eaecef] sm:text-sm sm:tracking-[0.25em]">
+                        About Me
+                    </p>
 
-                        <h2 className="max-w-3xl text-4xl font-semibold leading-tight tracking-[-0.03em] text-[#172033] sm:text-5xl md:text-6xl">
-                            Turning ideas into
-                            <span className="block font-serif italic font-normal">
-                                meaningful digital experiences.
-                            </span>
-                        </h2>
-                    </div>
-
-                    <span className="hidden h-16 w-16 items-center justify-center rounded-full border border-[#172033]/20 md:flex">
-                        <TbArrowUpRight size={22} />
-                    </span>
+                    <h3 className="max-w-4xl text-3xl font-semibold leading-[1.15] tracking-tight text-[#6180c3] sm:text-4xl md:text-5xl lg:text-6xl">
+                        <span className="block font-serif italic font-normal">
+                            Hi, I'm a Web Developer, Designer and Innovator.
+                        </span>
+                        <span className="mt-4 block font-serif text-xl font-normal italic leading-relaxed text-[#eaecee] sm:mt-5 sm:text-2xl md:text-3xl">
+                            Passionate about building modern digital experiences and smart
+                            business solutions.
+                        </span>
+                    </h3>
                 </div>
 
                 {/* Content */}
-                <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
-
-                    {/* Image */}
-                    <div className="lg:col-span-5">
-                        <div className="relative overflow-hidden bg-[#ddd8cc]">
-                            {/* <div className="aspect-[4/5] ">
-                               
-
-                            </div> */}
-                            <div className="relative aspect-[4/5] overflow-hidden bg-[#ddd8cc]">
-                                <span className="absolute inset-0 flex items-center justify-center text-sm uppercase tracking-[0.2em] text-[#5f6368]">
-                                    <img src={profileimg} alt="" className="h-full w-full object-cover rounded" />
-                                </span>
-                            </div>
-
-                            <div className="absolute bottom-5 left-5 bg-[#faf9f6] px-5 py-3">
-                                <p className="text-xs font-medium uppercase tracking-[0.2em] text-[#172033]">
-                                    Based in Nigeria
-                                </p>
-                            </div>
-                        </div>
-                    </div>
+                <div className="grid grid-cols-1 gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-16">
 
                     {/* Text */}
-                    <div className="flex flex-col justify-center lg:col-span-7">
-                        <p className="text-2xl font-medium leading-relaxed text-[#172033] md:text-3xl">
-                            My approach combines clean code, thoughtful design, and
-                            attention to detail. I focus on building digital experiences
-                            that are not only visually appealing but also easy to use
-                            across every screen size.
+                    <div className="flex flex-col justify-center lg:col-span-8">
+
+                        <p className="text-lg font-medium leading-relaxed text-[#e9ebf0] sm:text-xl md:text-2xl">
+                            I tutor beginners in programming, helping students understand
+                            coding concepts through practical examples, step-by-step
+                            explanations, and hands-on projects. My goal is to make
+                            programming easier to understand and give learners the
+                            confidence to build their own projects.
                         </p>
 
-                        <div className="mt-8 space-y-5 text-base leading-8 text-[#5f6368]">
+                        <div className="mt-6 space-y-4 text-lg leading-7 text-[#e7eaee] sm:mt-8 sm:space-y-5 sm:text-lg sm:leading-8">
 
                             <p>
-                                I work with modern technologies such as React, JavaScript,
-                                TypeScript, and Tailwind CSS, git,github, to turn ideas into reliable
+                                With experience using tools such as Git, GitHub, and
+                                Supabase, I build functional, maintainable, and efficient
                                 digital products.
                             </p>
 
                             <p>
-                                Whether it's a business website, an e-commerce platform, or
-                                a custom web application, my goal is to create user friendly experiences
-                                that help businesses grow and make a lasting impression.
+                                Whether it's a business website, an e-commerce platform,
+                                or a custom web application, my goal is to create
+                                user-friendly experiences that help businesses grow
+                                and make a lasting impression.
                             </p>
+
                         </div>
 
                         {/* CTA */}
-                        <div className="mt-10">
+                        <div className="mt-8 sm:mt-10">
                             <a
                                 href="#contact"
-                                className="group inline-flex items-center gap-3 border-b border-[#172033] pb-2 text-sm font-medium uppercase tracking-[0.15em] text-[#172033]"
+                                className="group inline-flex items-center gap-3 border-b border-[#172033] pb-2 text-xs font-medium uppercase tracking-[0.12em] text-[#e4e7ed] transition-colors hover:text-[#990e0e] sm:text-sm sm:tracking-[0.15em]"
                             >
                                 Let's Work Together
 
                                 <TbArrowUpRight
                                     size={17}
-                                    className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
+                                    className="shrink-0 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
                                 />
                             </a>
                         </div>
+
                     </div>
                 </div>
             </div>

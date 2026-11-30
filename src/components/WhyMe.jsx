@@ -52,9 +52,9 @@ function WhyMe() {
                         </p>
 
                         <h2 className="max-w-2xl text-4xl font-semibold leading-tight tracking-[-0.03em] text-[#172033] sm:text-5xl md:text-6xl">
-                            More than just
+                            More than just writing
                             <span className="block font-serif italic font-normal">
-                                writing code.
+                                code.
                             </span>
                         </h2>
                     </div>

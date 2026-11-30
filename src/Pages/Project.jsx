@@ -1,6 +1,6 @@
 import { TbArrowUpRight } from "react-icons/tb";
 import projects from "../Data/Project.js"
-
+import { FaGithub } from "react-icons/fa";
 
 
 
@@ -48,7 +48,7 @@ function Projects() {
                                 className={`lg:col-span-7 ${index % 2 !== 0 ? "lg:order-2" : ""
                                     }`}
                             >
-                                <div className="group relative overflow-hidden bg-[#ddd8cc]">
+                                <div className="group relative overflow-hidden bg-[#ddd8cc] rounded-2xl">
                                     <div className="aspect-[16/10]">
                                         <img
                                             src={project.image}
@@ -108,7 +108,7 @@ function Projects() {
                                 </div>
 
                                 {/* Links */}
-                                {/* <div className="mt-8 flex flex-wrap gap-6">
+                                <div className="mt-8 flex flex-wrap gap-6">
                                     <a
                                         href={project.liveLink}
                                         className="group inline-flex items-center gap-2 border-b border-[#172033] pb-2 text-sm font-medium text-[#172033]"
@@ -127,7 +127,7 @@ function Projects() {
                                         <FaGithub size={16} />
                                         GitHub
                                     </a>
-                                </div> */}
+                                </div>
                             </div>
                         </article>
                     ))}

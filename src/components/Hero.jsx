@@ -1,6 +1,6 @@
 import { FaArrowDown } from "react-icons/fa6";
 import { TbArrowUpRight } from "react-icons/tb";
-import logoimg from "../assets/logo.png"
+import logooimg from "../assets/logoo.jpg";
 
 
 
@@ -13,7 +13,7 @@ function Hero() {
 
                 {/* Background image */}
                 <img
-                    src={logoimg}
+                    src={logooimg}
                     alt=""
                     aria-hidden="true"
                     className="absolute inset-0 z-0 h-full w-full object-cover object-center[center-30%]"
@@ -58,6 +58,7 @@ function Hero() {
                                     responsive, and user-friendly websites that help businesses
                                     and organizations build a strong digital presence.
                                 </p>
+
 
                                 {/* Buttons */}
                                 <div className="mt-8 flex flex-wrap gap-4">
