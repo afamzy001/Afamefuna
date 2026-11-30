@@ -109,7 +109,7 @@ function Projects() {
 
                                 {/* Links */}
                                 <div className="mt-8 flex flex-wrap gap-6">
-                                    <a
+                                    {/* <a
                                         href={project.liveLink}
                                         className="group inline-flex items-center gap-2 border-b border-[#172033] pb-2 text-sm font-medium text-[#172033]"
                                     >
@@ -118,7 +118,7 @@ function Projects() {
                                             size={16}
                                             className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
                                         />
-                                    </a>
+                                    </a> */}
 
                                     <a
                                         href={project.githubLink}
