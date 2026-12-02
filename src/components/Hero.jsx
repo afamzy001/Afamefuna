@@ -1,5 +1,4 @@
 import { FaArrowDown } from "react-icons/fa6";
-import { TbArrowUpRight } from "react-icons/tb";
 import { LuArrowDownToLine } from "react-icons/lu";
 import profileimg from "../assets/profile.png";
 
