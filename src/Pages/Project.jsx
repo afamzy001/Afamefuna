@@ -11,18 +11,18 @@ function Projects() {
 
         <section
             id="projects"
-            className="bg-[#f3f0e8] px-6 py-24 lg:px-10 lg:py-32"
+            className="bg-[#010310] px-6 py-24 lg:px-10 lg:py-32"
         >
             <div className="mx-auto max-w-7xl">
 
                 {/* Header */}
                 <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
                     <div>
-                        <p className="mb-5 text-sm font-medium uppercase tracking-[0.25em] text-[#5f6368]">
+                        <p className="mb-5 text-sm font-medium uppercase tracking-[0.25em] text-stone-100">
                             Selected Projects
                         </p>
 
-                        <h2 className="max-w-3xl text-4xl font-semibold leading-tight tracking-[-0.03em] text-[#172033] sm:text-5xl md:text-6xl">
+                        <h2 className="max-w-3xl text-4xl font-semibold leading-tight tracking-[-0.03em] text-green-600 sm:text-5xl md:text-6xl">
                             A selection of
                             <span className="block font-serif italic font-normal">
                                 work I'm proud of.
@@ -30,7 +30,7 @@ function Projects() {
                         </h2>
                     </div>
 
-                    <p className="max-w-md text-base leading-7 text-[#5f6368]">
+                    <p className="max-w-md text-base leading-7 text-stone-100">
                         Here are some of the digital experiences and business solutions
                         I've worked on using modern front-end technologies.
                     </p>
@@ -76,22 +76,22 @@ function Projects() {
                                     }`}
                             >
                                 <div className="flex items-center gap-4">
-                                    <span className="text-sm font-medium text-[#8a8d91]">
+                                    <span className="text-sm font-medium text-[#e1e5ea]">
                                         {project.number}
                                     </span>
 
                                     <span className="h-px w-8 bg-[#172033]/30" />
 
-                                    <span className="text-xs font-medium uppercase tracking-[0.15em] text-[#5f6368]">
+                                    <span className="text-xs font-medium uppercase tracking-[0.15em] text-stone-100">
                                         {project.category}
                                     </span>
                                 </div>
 
-                                <h3 className="mt-6 text-3xl font-semibold tracking-[-0.03em] text-[#172033] md:text-4xl">
+                                <h3 className="mt-6 text-3xl font-semibold tracking-[-0.03em] text-green-600 md:text-4xl">
                                     {project.title}
                                 </h3>
 
-                                <p className="mt-5 text-base leading-8 text-[#5f6368]">
+                                <p className="mt-5 text-base leading-8 text-[#e4e7ec]">
                                     {project.description}
                                 </p>
 
@@ -100,7 +100,7 @@ function Projects() {
                                     {project.technologies.map((technology) => (
                                         <span
                                             key={technology}
-                                            className="border border-[#172033]/15 px-3 py-2 text-xs text-[#5f6368]"
+                                            className="border border-[#172033]/15 px-3 py-2 text-xs text-[#dee1e6]"
                                         >
                                             {technology}
                                         </span>
@@ -122,7 +122,7 @@ function Projects() {
 
                                     <a
                                         href={project.githubLink}
-                                        className="group inline-flex items-center gap-2 border-b border-[#172033] pb-2 text-sm font-medium text-[#172033]"
+                                        className="group inline-flex items-center gap-2 border-b border-[#172033] pb-2 text-sm font-medium text-[#fafbfc]"
                                     >
                                         <FaGithub size={16} />
                                         GitHub
@@ -136,13 +136,13 @@ function Projects() {
                 {/* Bottom CTA */}
                 <div className="mt-24 border-t border-[#172033]/15 pt-10">
                     <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
-                        <p className="text-xl font-medium text-[#172033]">
+                        <p className="text-xl font-medium text-[#edeff4]">
                             Have a project in mind?
                         </p>
 
                         <a
                             href="#contact"
-                            className="group inline-flex items-center gap-3 text-sm font-medium uppercase tracking-[0.15em] text-[#172033]"
+                            className="group inline-flex items-center gap-3 text-sm font-medium uppercase tracking-[0.15em] text-[#e1e4e9]"
                         >
                             Let's Talk
                             <TbArrowUpRight

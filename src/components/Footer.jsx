@@ -15,7 +15,7 @@ function Footer() {
                         {/* Brand */}
                         <div>
                             <h2 className="text-3xl font-semibold tracking-tight">
-                                Afamzy
+                                AfAMIK
                             </h2>
 
                             <p className="mt-5 max-w-sm text-sm leading-7 text-white/50">

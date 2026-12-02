@@ -1,5 +1,6 @@
 import { TbArrowUpRight } from "react-icons/tb";
 import profileimg from "../assets/profile.png"
+import { GoArrowSwitch } from "react-icons/go";
 
 
 
@@ -10,7 +11,7 @@ function About() {
         <section
 
             id="about"
-            className="overflow-hidden  bg-[#193326] px-4 py-16 sm:px-6 sm:py-20 lg:px-10 lg:py-32"
+            className="overflow-hidden  bg-[#010310] px-4 py-16 sm:px-6 sm:py-20 lg:px-10 lg:py-32"
         >
 
             <div className="mx-auto w-full max-w-7xl ">
@@ -67,11 +68,11 @@ function About() {
                         <div className="mt-8 sm:mt-10">
                             <a
                                 href="#contact"
-                                className="group inline-flex items-center gap-3 border-b border-[#172033] pb-2 text-xs font-medium uppercase tracking-[0.12em] text-[#e4e7ed] transition-colors hover:text-[#990e0e] sm:text-sm sm:tracking-[0.15em]"
+                                className="group inline-flex items-center gap-3 border-b border-[#172033] pb-2 text-xs font-medium uppercase tracking-[0.12em] text-green-600 transition-colors underline sm:text-sm sm:tracking-[0.15em]"
                             >
                                 Let's Work Together
 
-                                <TbArrowUpRight
+                                <GoArrowSwitch
                                     size={17}
                                     className="shrink-0 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
                                 />

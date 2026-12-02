@@ -1,6 +1,7 @@
 import { FaArrowDown } from "react-icons/fa6";
 import { TbArrowUpRight } from "react-icons/tb";
-import logooimg from "../assets/logoo.jpg";
+import { LuArrowDownToLine } from "react-icons/lu";
+import profileimg from "../assets/profile.png";
 
 
 
@@ -13,10 +14,10 @@ function Hero() {
 
                 {/* Background image */}
                 <img
-                    src={logooimg}
-                    alt=""
+                    src={profileimg}
+                    alt="profile.png"
                     aria-hidden="true"
-                    className="absolute inset-0 z-0 h-full w-full object-cover object-center[center-30%]"
+                    className="absolute inset-0 z-0 h-full   w-full object-cover object-center[center-30%]"
                 />
 
                 {/* Dark overlay */}
@@ -32,7 +33,7 @@ function Hero() {
                         {/* Small Intro */}
                         <div className="mb-8 flex items-center gap-3">
                             <span className="h-px w-10 bg-[#b4c6ec]" />
-                            <p className="text-sm font-medium uppercase tracking-[0.25em] text-white">
+                            <p className="text-sm font-medium uppercase tracking-[0.25em] text-green-600">
                                 Front-End Developer
                             </p>
                         </div>
@@ -54,7 +55,7 @@ function Hero() {
                             {/* Description */}
                             <div className="max-w-xl">
                                 <p className="text-lg leading-8 text-[#dadee4] md:text-xl">
-                                    I'm Afamefuna Innocent Ojinwadi, a Front-End Developer focused on creating modern,
+                                    I'm <span className="text-green-600">Afamefuna Innocent Ojinwadi</span>, a Front-End Developer focused on creating modern,
                                     responsive, and user-friendly websites that help businesses
                                     and organizations build a strong digital presence.
                                 </p>
@@ -64,10 +65,10 @@ function Hero() {
                                 <div className="mt-8 flex flex-wrap gap-4">
                                     <a
                                         href="#projects"
-                                        className="group flex items-center gap-3 bg-[#f3f0e8] px-6 py-4 text-sm font-medium text-black rounded-2xl "
+                                        className="group flex items-center gap-3 bg-green-600 px-6 py-4 text-sm font-medium text-black rounded-2xl "
                                     >
-                                        View My Projects
-                                        <TbArrowUpRight
+                                        Download CV
+                                        <LuArrowDownToLine
                                             size={18}
                                             className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
                                         />
@@ -77,21 +78,27 @@ function Hero() {
                                         href="#contact"
                                         className="flex items-center gap-3 bg-[#f3f0e8] rounded-2xl  px-6 py-4 text-sm font-medium text-black"
                                     >
-                                        Let's Work Together
+                                        Let's Team up
+                                        <FaArrowDown
+                                            size={18}
+                                            className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
+                                        />
                                     </a>
+
+                                    {/* Scroll Indicator */}
+                                    {/* <div className="flex items-center justify-start gap-4 lg:justify-end">
+                                        <div className="flex h-14 w-14 items-center justify-center rounded-full border border-stone-100">
+                                            <FaArrowDown size={20} className="text-stone-100" />
+                                        </div>
+
+                                        <p className="max-w-32 text-xs uppercase tracking-[0.2em] text-[#c3c7cc]">
+                                            Explore my work
+                                        </p>
+                                    </div> */}
                                 </div>
                             </div>
 
-                            {/* Scroll Indicator */}
-                            <div className="flex items-center justify-start gap-4 lg:justify-end">
-                                <div className="flex h-14 w-14 items-center justify-center rounded-full border border-stone-100">
-                                    <FaArrowDown size={20} className="text-stone-100" />
-                                </div>
 
-                                <p className="max-w-32 text-xs uppercase tracking-[0.2em] text-[#c3c7cc]">
-                                    Explore my work
-                                </p>
-                            </div>
                         </div>
 
                         {/* Decorative Line */}
@@ -103,11 +110,11 @@ function Hero() {
                             <span>Css</span>
                             <span>React</span>
                             <span>JavaScript</span>
-                            <span>TypeScript</span>
-                            <span>Bootstrap</span>
+                            <span>PHP</span>
                             <span>Tailwind CSS</span>
                             <span>Responsive Design</span>
-                            <span>Node.js</span>
+                            <span>Supabase</span>
+                            <span>GitHub</span>
                         </div>
                     </div>
                 </div>

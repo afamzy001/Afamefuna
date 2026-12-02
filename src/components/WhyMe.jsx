@@ -6,6 +6,7 @@ import { TbArrowUpRight } from "react-icons/tb";
 
 
 const reasons = [
+
     {
         number: "01",
         icon: HiOutlineDevicePhoneMobile,
@@ -40,18 +41,18 @@ function WhyMe() {
     return (
         <section
             id="why-me"
-            className="bg-[#faf9f6] px-6 py-24 lg:px-10 lg:py-32"
+            className="bg-[#172033] px-6 py-24 lg:px-10 lg:py-32"
         >
             <div className="mx-auto max-w-7xl">
 
                 {/* Header */}
                 <div className="grid gap-8 lg:grid-cols-2 lg:items-end">
                     <div>
-                        <p className="mb-5 text-sm font-medium uppercase tracking-[0.25em] text-[#5f6368]">
+                        <p className="mb-5 text-sm font-medium uppercase tracking-[0.25em] text-[#d8dce2]">
                             Why Work With Me
                         </p>
 
-                        <h2 className="max-w-2xl text-4xl font-semibold leading-tight tracking-[-0.03em] text-[#172033] sm:text-5xl md:text-6xl">
+                        <h2 className="max-w-2xl text-4xl font-semibold leading-tight tracking-[-0.03em] text-green-600 sm:text-5xl md:text-6xl">
                             More than just writing
                             <span className="block font-serif italic font-normal">
                                 code.
@@ -59,7 +60,7 @@ function WhyMe() {
                         </h2>
                     </div>
 
-                    <p className="max-w-lg text-base leading-8 text-[#5f6368] lg:justify-self-end">
+                    <p className="max-w-lg text-base leading-8 text-[#d8dce1] lg:justify-self-end">
                         I approach every project with a combination of technical
                         thinking, creativity, and attention to detail. My goal is to
                         create digital experiences that look professional and solve
@@ -68,14 +69,14 @@ function WhyMe() {
                 </div>
 
                 {/* Reasons Grid */}
-                <div className="mt-20 grid border-t border-[#172033]/15 md:grid-cols-2">
+                <div className="mt-20 grid border border-[#d8dce1]/15 md:grid-cols-2">
                     {reasons.map((reason) => {
                         const Icon = reason.icon;
 
                         return (
                             <article
                                 key={reason.number}
-                                className="group border-b border-[#172033]/15 p-8 transition-colors duration-300 hover:bg-[#f3f0e8] md:p-10 md:odd:border-r"
+                                className="group rounded-2xl border-b border-[#d8dce1]/15 p-8 transition-colors duration-300 bg-[#f3f0e8] md:p-10 md:odd:border-r"
                             >
                                 {/* Top Row */}
                                 <div className="flex items-start justify-between">
@@ -90,11 +91,11 @@ function WhyMe() {
 
                                 {/* Content */}
                                 <div className="mt-12">
-                                    <h3 className="text-2xl font-semibold tracking-[-0.02em] text-[#172033] md:text-3xl">
+                                    <h3 className="text-2xl font-semibold tracking-[-0.02em] text-green-600 md:text-3xl">
                                         {reason.title}
                                     </h3>
 
-                                    <p className="mt-5 max-w-md text-base leading-7 text-[#5f6368]">
+                                    <p className="mt-5 max-w-md text-base font-bold leading-7 text-[#5f6368]">
                                         {reason.description}
                                     </p>
                                 </div>
