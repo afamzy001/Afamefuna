@@ -63,7 +63,8 @@ function Hero() {
                                 {/* Buttons */}
                                 <div className="mt-8 flex flex-wrap gap-4">
                                     <a
-                                        href="#projects"
+                                        href="/Afamefuna.pdf"
+                                        download="Ojinwadi Afamefuna.pdf"
                                         className="group flex items-center gap-3 bg-green-600 px-6 py-4 text-sm font-medium text-black rounded-2xl "
                                     >
                                         Download CV
