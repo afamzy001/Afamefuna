@@ -46,10 +46,10 @@ export default function Navbar() {
                         About Me
                     </Link>
 
-                    <Link to="/whyme"
+                    <Link to="/cv.pdf"
                         className="  rounded px-5 py-3 text-sm font-medium text-[#cfddd5] hover:bg-green-600 hover:text-white"
                     >
-                        Why Me
+                        Download CV
                     </Link>
 
                     <Link to="/projects"
@@ -88,7 +88,7 @@ export default function Navbar() {
 
             {/* Mobile Navigation */}
             <div
-                className={`overflow-hidden border-t border-[#172033]/10 bg-[#faf9f6] transition-all duration-300 lg:hidden ${isOpen ? "max-h-\[500px/] opacity-100" : "max-h-0 opacity-0"
+                className={`absolute left top-full overflow-hidden border-t border-[#172033]/10 bg-[#faf9f6] rounded-1xl transition-all duration-300 lg:hidden ${isOpen ? "max-h-\[500px/] opacity-100" : "max-h-0 opacity-0 "
                     }`}
             >
                 <ul className="mx-auto flex max-w-7xl flex-col px-6 py-6">
@@ -98,15 +98,16 @@ export default function Navbar() {
                     >
                         About Me
                     </Link>
-                    <Link to="/whyme"
+                    <a href="/cv.pdf"
+                        download="cv.pdf"
                         className=" py-4 text-base font-medium text-[#172033]"
                     >
-                        Why Me
-                    </Link>
-                    <Link to="/about"
+                        Download CV
+                    </a>
+                    <Link to="/projects"
                         className=" py-4 text-base font-medium text-[#172033]"
                     >
-                        About Project
+                        Projects
                     </Link>
                     <Link to="/contact"
                         className=" py-4 text-base font-medium text-[#172033]"
